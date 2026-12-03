@@ -86,4 +86,17 @@ h1,h2,h3,.navbar-brand { font-family: 'Manrope', sans-serif; letter-spacing: -0.
   .profile-card { max-width: 285px; }
   .profile-photo { width: 205px; height: 205px; }
   .contact-form { padding: 22px; }
+
+
+.project-highlight {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.filter-btn.active {
+  background-color: #212529;
+  color: white;
+  border-color: #212529;
+}
+
+
 }
