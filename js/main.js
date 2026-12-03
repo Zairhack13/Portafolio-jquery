@@ -1,10 +1,8 @@
 
-// Esperamos a que el documento esté listo.
+
 $(document).ready(function () {
 
-  // ==========================================
-  // 1. MODAL DINÁMICO DE LOS PROYECTOS
-  // ==========================================
+  
 
   $('#projectModal').on('show.bs.modal', function (event) {
     const trigger = event.relatedTarget;
@@ -13,10 +11,6 @@ $(document).ready(function () {
     $('#projectModalBody').text($(trigger).attr('data-detail'));
   });
 
-
-  // ==========================================
-  // 2. FILTRAR Y BUSCAR PROYECTOS
-  // ==========================================
 
   function actualizarProyectos() {
 
@@ -99,9 +93,6 @@ $(document).ready(function () {
   );
 
 
-  // ==========================================
-  // 3. VALIDACIÓN DEL FORMULARIO
-  // ==========================================
 
   const formulario = $('#contactForm');
   const mensajeExito = $('#formSuccess');
@@ -132,7 +123,7 @@ $(document).ready(function () {
     }
   });
 
-  // Evento submit.
+  
   formulario.submit(function (event) {
 
     event.preventDefault();
@@ -180,11 +171,7 @@ $(document).ready(function () {
   });
 
 
-  // ==========================================
-  // 4. PLUGIN JQUERY KNOB
-  // VISUALIZACIÓN DE HABILIDADES
-  // ==========================================
-
+ 
   if ($.fn.knob) {
 
     $('.skill-knob').knob({
@@ -207,13 +194,11 @@ $(document).ready(function () {
   }
 
 
-  // ==========================================
-  // 5. MANIPULACIÓN AVANZADA DEL DOM
-  // ==========================================
+ 
 
   const contenedorHabilidades = $('#skillsVisual');
 
-  // Creamos un mensaje dinámicamente.
+ 
   const tituloTecnologias = $('<h3>')
     .addClass('h5 mt-4 mb-3')
     .text('Tecnologías que utilizo');
@@ -223,44 +208,35 @@ $(document).ready(function () {
     .attr('id', 'skillsInfo')
     .text('Los indicadores representan mi nivel de práctica actual.');
 
-  // Insertamos un elemento antes del contenedor de habilidades.
+  
   contenedorHabilidades.before(tituloTecnologias);
 
-  // Insertamos otro elemento después.
   contenedorHabilidades.after(mensajeHabilidades);
 
 
-  // CLONAR ELEMENTOS DEL DOM.
-
-  // Seleccionamos una etiqueta existente.
+ 
   const tecnologiaOriginal = $('.tech-pill').first();
 
-  // Creamos una copia sin eventos ni identificadores duplicados.
   const nuevaTecnologia = tecnologiaOriginal.clone();
 
-  // Cambiamos su contenido.
   nuevaTecnologia
     .text('jQuery')
     .addClass('jquery-pill');
 
-  // Agregamos la copia al grupo de tecnologías.
   tecnologiaOriginal.parent().append(nuevaTecnologia);
 
 
-  // RECORRER EL DOM.
-
-  // .parent(): encontramos el contenedor de las habilidades.
+  
   const padreHabilidades = $('.skill-item').parent();
 
-  // .children(): obtenemos sus elementos hijos.
   const elementosHabilidades = padreHabilidades.children('.skill-item');
 
-  // .find() y .siblings(): buscamos el indicador y su título hermano.
+ 
   elementosHabilidades.each(function () {
 
     const indicador = $(this).find('.skill-knob');
 
-    // .siblings(): localizamos el título que comparte el mismo padre.
+    
     const titulo = indicador.siblings('h3');
 
     console.log(
@@ -272,10 +248,7 @@ $(document).ready(function () {
   });
 
 
-  // ==========================================
-  // 6. PANEL INTERACTIVO DE HABILIDADES
-  // EFECTOS SLIDEUP Y SLIDEDOWN
-  // ==========================================
+
 
   const botonInfo = $('<button>')
     .attr('type', 'button')
@@ -283,10 +256,9 @@ $(document).ready(function () {
     .addClass('btn btn-outline-secondary btn-sm mt-2')
     .text('Ver información de las habilidades');
 
-  // Insertamos el botón después del mensaje.
+
   $('#skillsInfo').after(botonInfo);
 
-  // Creamos un panel oculto.
   const panelInfo = $('<div>')
     .attr('id', 'skillsDetails')
     .addClass('alert alert-secondary mt-2')
@@ -298,7 +270,7 @@ $(document).ready(function () {
 
   botonInfo.after(panelInfo);
 
-  // Evento click para desplegar u ocultar información.
+
   botonInfo.click(function () {
 
     if (panelInfo.is(':visible')) {
@@ -316,14 +288,11 @@ $(document).ready(function () {
   });
 
 
-  // ==========================================
-  // 7. ANIMACIONES DE LAS SECCIONES
-  // EFECTOS FADEIN, FADEOUT Y DELAY
-  // ==========================================
+
 
   const secciones = $('main > section.section-pad');
 
-  // Preparamos las secciones para su aparición gradual.
+
   secciones.css('opacity', 0);
 
   function mostrarSecciones() {
@@ -338,7 +307,7 @@ $(document).ready(function () {
         const desplazamiento = $(window).scrollTop();
         const alturaVentana = $(window).height();
 
-        // Detectamos si la sección está cerca de la pantalla.
+       
         if (posicion < desplazamiento + alturaVentana - 100) {
 
           seccion
@@ -353,17 +322,14 @@ $(document).ready(function () {
     });
   }
 
-  // Evento scroll: activa las animaciones al desplazarse.
+  
   $(window).on('scroll', mostrarSecciones);
 
-  // Ejecutamos una primera revisión al cargar la página.
+ 
   mostrarSecciones();
 
 
-  // ==========================================
-  // 8. ANIMACIÓN DE ELEMENTOS AL PASAR EL CURSOR
-  // EFECTO ANIMATE
-  // ==========================================
+
 
   $('.skill-item').hover(
 
@@ -385,9 +351,7 @@ $(document).ready(function () {
   );
 
 
-  // ==========================================
-  // 9. EFECTO DE APARICIÓN DEL MENSAJE
-  // ==========================================
+
 
   $('#skillsInfo')
     .hide()
