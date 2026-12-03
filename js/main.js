@@ -244,7 +244,7 @@ $(document).ready(function () {
     .addClass('jquery-pill');
 
   // Agregamos la copia al grupo de tecnologías.
-  $('.tech-pill').parent().append(nuevaTecnologia);
+  tecnologiaOriginal.parent().append(nuevaTecnologia);
 
 
   // RECORRER EL DOM.
@@ -255,13 +255,13 @@ $(document).ready(function () {
   // .children(): obtenemos sus elementos hijos.
   const elementosHabilidades = padreHabilidades.children('.skill-item');
 
-  // .find(): buscamos los indicadores dentro de cada habilidad.
+  // .find() y .siblings(): buscamos el indicador y su título hermano.
   elementosHabilidades.each(function () {
 
     const indicador = $(this).find('.skill-knob');
 
-    // .siblings(): encontramos el título hermano del indicador.
-    const titulo = indicador.closest('.skill-item').find('h3');
+    // .siblings(): localizamos el título que comparte el mismo padre.
+    const titulo = indicador.siblings('h3');
 
     console.log(
       'Habilidad:',
@@ -382,7 +382,6 @@ $(document).ready(function () {
       }, 200);
 
     }
-
   );
 
 
