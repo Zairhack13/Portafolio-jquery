@@ -45,3 +45,15 @@ https://zairhack13.github.io/Portafolio/
 **Aldo Avilés**
 
 Estudiante de Ingeniería en Sistemas Computacionales.
+
+
+## Unidad 2 – Interactividad con jQuery
+
+En esta unidad se incorporaron las siguientes funcionalidades:
+
+- Búsqueda y filtrado dinámico de proyectos.
+- Validación interactiva del formulario.
+- Animaciones y efectos con jQuery.
+- Manipulación avanzada del DOM.
+- Integración del plugin jQuery Knob para visualizar habilidades.
+
