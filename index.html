@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Portafolio profesional de un estudiante de Ingeniería en Sistemas Computacionales.">
+  <title>Portafolio de Aldo Avilés | Estudiante de Ingeniería en Sistemas</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Tipografía personalizada -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top site-nav">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#inicio">Mi<span class="brand-dot">.</span>Portafolio</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal"
+        aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menuPrincipal">
+        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link" href="#sobre-mi">Sobre mí</a></li>
+          <li class="nav-item"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+          <li class="nav-item"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+          <li class="nav-item ms-lg-2"><a class="btn btn-accent btn-sm px-3" href="#contacto">Hablemos</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <header id="inicio" class="hero-section">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-12 col-md-7 col-lg-7">
+            <span class="eyebrow"><span class="status-dot"></span> PORTAFOLIO PERSONAL</span>
+            <h1 class="display-3 fw-bold mt-3">Hola, soy <span class="text-accent">Aldo Avilés.</span></h1>
+            <h2 class="h3 hero-subtitle">Estudiante de Ingeniería en Sistemas Computacionales</h2>
+            <p class="hero-copy mt-3">Me gusta la tecnología y disfruto aprender cómo funcionan las cosas. Estoy construyendo mi camino en el desarrollo de software, creando proyectos y buscando nuevas formas de resolver problemas.</p>
+            <div class="d-flex flex-wrap gap-3 mt-4">
+              <a class="btn btn-accent btn-lg" href="#proyectos">Ver proyectos <span aria-hidden="true">↗</span></a>
+              <a class="btn btn-outline-light btn-lg" href="#contacto">Contactarme</a>
+            </div>
+          </div>
+          <div class="col-12 col-md-5 col-lg-5">
+            <div class="profile-card mx-auto">
+              <div class="profile-orbit orbit-one"></div>
+              <div class="profile-orbit orbit-two"></div>
+              <img class="profile-photo" src="img/aldo-aviles.jpeg" alt="Fotografía de perfil de Aldo Avilés">
+              <div class="profile-caption"><span class="status-dot"></span> Con ganas de aprender y crear</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-decoration"></div>
+    </header>
+
+    <section id="sobre-mi" class="section-pad">
+      <div class="container">
+        <div class="row g-4 align-items-start">
+          <div class="col-12 col-md-4 col-lg-4">
+            <p class="section-kicker">UN POCO SOBRE MÍ</p>
+            <h2 class="section-title">La tecnología<br><span class="text-accent">me inspira.</span></h2>
+          </div>
+          <div class="col-12 col-md-8 col-lg-8">
+            <p class="lead-copy">Soy Aldo Avilés, estudiante de Ingeniería en Sistemas Computacionales. Me interesa el desarrollo web y la programación porque me permiten combinar creatividad y lógica para crear cosas que otras personas puedan utilizar.</p>
+            <p class="body-copy">En este espacio comparto algunos ejercicios y proyectos en los que he trabajado mientras aprendo. Todavía tengo mucho por descubrir, pero cada práctica me ayuda a mejorar y a entender mejor el mundo del desarrollo.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="proyectos" class="section-pad projects-section">
+      <div class="container">
+        <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+          <div><p class="section-kicker">LO QUE HE HECHO</p><h2 class="section-title mb-0">Algunos proyectos<span class="text-accent">.</span></h2></div>
+          <span class="muted-label">Ideas que voy convirtiendo en realidad</span>
+        </div>
+        <div class="row g-4">
+          <div class="col-12 col-sm-6 col-lg-4">
+            <article class="card project-card h-100">
+              <div class="project-visual visual-purple"><span>01</span><div class="visual-symbol">▦</div></div>
+              <div class="card-body p-4">
+                <span class="badge badge-soft mb-3">Desarrollo web</span>
+                <h3 class="h5 fw-bold">Tienda en línea</h3>
+                <p class="card-text">Propuesta de una tienda digital con catálogo de productos, organización por categorías y experiencia de compra sencilla.</p>
+                <button class="btn btn-link p-0 project-link" data-bs-toggle="modal" data-bs-target="#projectModal" data-project="Tienda en línea" data-detail="Proyecto académico/en desarrollo: una tienda digital con catálogo, categorías y una interfaz pensada para facilitar la consulta de productos.">Ver detalles ↗</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-4">
+            <article class="card project-card h-100">
+              <div class="project-visual visual-blue"><span>02</span><div class="visual-symbol">⌘</div></div>
+              <div class="card-body p-4">
+                <span class="badge badge-soft mb-3">Aplicación móvil</span>
+                <h3 class="h5 fw-bold">Aplicación de consulta</h3>
+                <p class="card-text">Práctica de desarrollo móvil para explorar pantallas, componentes y navegación dentro de una aplicación.</p>
+                <button class="btn btn-link p-0 project-link" data-bs-toggle="modal" data-bs-target="#projectModal" data-project="Aplicación de consulta" data-detail="Proyecto académico de práctica móvil. Permite trabajar con componentes, estructura de pantallas y navegación usando herramientas del ecosistema Expo.">Ver detalles ↗</button>
+              </div>
+            </article>
+          </div>
+          <div class="col-12 col-sm-6 col-lg-4">
+            <article class="card project-card h-100">
+              <div class="project-visual visual-orange"><span>03</span><div class="visual-symbol">✳</div></div>
+              <div class="card-body p-4">
+                <span class="badge badge-soft mb-3">Diseño de interfaz</span>
+                <h3 class="h5 fw-bold">Sitio informativo</h3>
+                <p class="card-text">Diseño responsive enfocado en presentar información de forma clara, ordenada y accesible desde distintos dispositivos.</p>
+                <button class="btn btn-link p-0 project-link" data-bs-toggle="modal" data-bs-target="#projectModal" data-project="Sitio informativo" data-detail="Ejercicio de diseño frontend que utiliza estructura semántica, sistema de cuadrícula y componentes de Bootstrap para adaptarse a diferentes tamaños de pantalla.">Ver detalles ↗</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="habilidades" class="section-pad">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-12 col-lg-5">
+            <p class="section-kicker">LO QUE ESTOY APRENDIENDO</p>
+            <h2 class="section-title">Herramientas para <span class="text-accent">crear.</span></h2>
+            <p class="body-copy mt-3">Estas son algunas herramientas con las que he tenido oportunidad de practicar. Sigo aprendiendo y ganando experiencia con cada proyecto.</p>
+          </div>
+          <div class="col-12 col-lg-7">
+            <div class="skill-row"><div class="d-flex justify-content-between"><strong>HTML5 y CSS3</strong><span>En desarrollo</span></div><div class="progress"><div class="progress-bar" style="width:75%"></div></div></div>
+            <div class="skill-row"><div class="d-flex justify-content-between"><strong>Bootstrap 5</strong><span>En desarrollo</span></div><div class="progress"><div class="progress-bar" style="width:70%"></div></div></div>
+            <div class="skill-row"><div class="d-flex justify-content-between"><strong>JavaScript</strong><span>En aprendizaje</span></div><div class="progress"><div class="progress-bar" style="width:50%"></div></div></div>
+            <div class="skill-row"><div class="d-flex justify-content-between"><strong>PHP y bases de datos</strong><span>En aprendizaje</span></div><div class="progress"><div class="progress-bar" style="width:45%"></div></div></div>
+            <div class="d-flex flex-wrap gap-2 mt-4"><span class="tech-pill">VS Code</span><span class="tech-pill">Git / GitHub</span><span class="tech-pill">MySQL</span><span class="tech-pill">Diseño responsive</span></div>
+          </div>
+        </div>
+
+        <div class="accordion custom-accordion mt-5" id="skillsAccordion">
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#skillOne" aria-expanded="true" aria-controls="skillOne">¿Cómo trabajo en un proyecto?</button></h3>
+            <div id="skillOne" class="accordion-collapse collapse show" data-bs-parent="#skillsAccordion"><div class="accordion-body">Primero identifico la necesidad, después organizo el contenido y la estructura, construyo una primera versión y finalmente pruebo su funcionamiento en distintos tamaños de pantalla.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#skillTwo" aria-expanded="false" aria-controls="skillTwo">¿Qué quiero aprender después?</button></h3>
+            <div id="skillTwo" class="accordion-collapse collapse" data-bs-parent="#skillsAccordion"><div class="accordion-body">Quiero profundizar en JavaScript, accesibilidad, consumo de APIs, control de versiones y buenas prácticas para desarrollar aplicaciones seguras y mantenibles.</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="contact-section section-pad">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-12 col-lg-5">
+            <p class="section-kicker">PONTE EN CONTACTO</p>
+            <h2 class="section-title">¿Creamos algo <span class="text-accent">juntos?</span></h2>
+            <p class="body-copy mt-3">Si quieres platicar sobre algún proyecto, compartir una idea o simplemente ponerte en contacto, puedes dejarme un mensaje aquí.</p>
+            <div class="contact-note mt-4"><span class="status-dot"></span> Siempre dispuesto a aprender y colaborar</div>
+          </div>
+          <div class="col-12 col-lg-7">
+            <form id="contactForm" class="contact-form needs-validation" novalidate>
+              <div class="row g-3">
+                <div class="col-12 col-md-6"><label for="nombre" class="form-label">Nombre</label><input type="text" class="form-control" id="nombre" placeholder="Tu nombre" required minlength="2"><div class="invalid-feedback">Escribe tu nombre (mínimo 2 caracteres).</div></div>
+                <div class="col-12 col-md-6"><label for="correo" class="form-label">Correo electrónico</label><input type="email" class="form-control" id="correo" placeholder="nombre@correo.com" required><div class="invalid-feedback">Escribe un correo electrónico válido.</div></div>
+                <div class="col-12"><label for="asunto" class="form-label">Asunto</label><select id="asunto" class="form-select" required><option value="" selected disabled>Selecciona un tema</option><option>Consulta sobre proyectos</option><option>Colaboración académica</option><option>Otro asunto</option></select><div class="invalid-feedback">Selecciona un asunto.</div></div>
+                <div class="col-12"><label for="mensaje" class="form-label">Mensaje</label><textarea class="form-control" id="mensaje" rows="4" placeholder="Cuéntame en qué puedo ayudarte..." required minlength="10"></textarea><div class="invalid-feedback">Escribe un mensaje de al menos 10 caracteres.</div></div>
+                <div class="col-12 d-flex flex-wrap align-items-center gap-3"><button class="btn btn-accent btn-lg" type="submit">Enviar mensaje ↗</button><span class="form-hint">Validación HTML5 incluida.</span></div>
+              </div>
+              <div id="formSuccess" class="alert alert-success mt-4 d-none" role="alert">¡Gracias por escribirme! Los datos se validaron correctamente. Este formulario es una demostración académica y todavía no envía correos.</div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between gap-2">
+      <span>© 2026 · Aldo Avilés · Portafolio personal</span>
+      <a href="#inicio" class="footer-link">Volver al inicio ↑</a>
+    </div>
+  </footer>
+
+  <!-- Modal de Bootstrap -->
+  <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+      <div class="modal-header"><h2 class="modal-title fs-5" id="projectModalLabel">Proyecto</h2><button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button></div>
+      <div class="modal-body" id="projectModalBody">Descripción del proyecto.</div>
+      <div class="modal-footer"><button type="button" class="btn btn-accent" data-bs-dismiss="modal">Cerrar</button></div>
+    </div></div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
