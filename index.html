@@ -60,8 +60,8 @@
 
             <p class="hero-copy mt-3">
               Me gusta la tecnología y disfruto aprender cómo funcionan las cosas.
-              Estoy construyendo mi camino en el desarrollo de software, creando
-              proyectos y buscando nuevas formas de resolver problemas.
+              Estoy construyendo mi camino en el desarrollo de software, creando proyectos
+              y buscando nuevas formas de resolver problemas.
             </p>
 
             <div class="d-flex flex-wrap gap-3 mt-4">
@@ -98,15 +98,13 @@
             <p class="lead-copy">
               Soy Aldo Avilés, estudiante de Ingeniería en Sistemas Computacionales.
               Me interesa el desarrollo web y la programación porque me permiten
-              combinar creatividad y lógica para crear cosas que otras personas
-              puedan utilizar.
+              combinar creatividad y lógica para crear cosas que otras personas puedan utilizar.
             </p>
 
             <p class="body-copy">
-              En este espacio comparto algunos ejercicios y proyectos en los que
-              he trabajado mientras aprendo. Todavía tengo mucho por descubrir,
-              pero cada práctica me ayuda a mejorar y a entender mejor el mundo
-              del desarrollo.
+              En este espacio comparto algunos ejercicios y proyectos en los que he trabajado
+              mientras aprendo. Todavía tengo mucho por descubrir, pero cada práctica me ayuda
+              a mejorar y a entender mejor el mundo del desarrollo.
             </p>
           </div>
 
@@ -126,7 +124,7 @@
           <span class="muted-label">Ideas que voy convirtiendo en realidad</span>
         </div>
 
-        <!-- BUSCADOR Y FILTROS -->
+        <!-- BÚSQUEDA Y FILTROS -->
         <div id="projectTools" class="mb-4">
           <div class="row g-3 align-items-center">
 
@@ -162,7 +160,6 @@
         <!-- TARJETAS DE PROYECTOS -->
         <div class="row g-4" id="projectList">
 
-          <!-- PROYECTO 1 -->
           <div class="col-12 col-sm-6 col-lg-4 project-column">
             <article class="card project-card h-100" data-category="web">
 
@@ -181,8 +178,7 @@
                 </p>
 
                 <button class="btn btn-link p-0 project-link"
-                  data-bs-toggle="modal"
-                  data-bs-target="#projectModal"
+                  data-bs-toggle="modal" data-bs-target="#projectModal"
                   data-project="Tienda en línea"
                   data-detail="Proyecto académico/en desarrollo: una tienda digital con catálogo, categorías y una interfaz pensada para facilitar la consulta de productos.">
                   Ver detalles ↗
@@ -192,7 +188,6 @@
             </article>
           </div>
 
-          <!-- PROYECTO 2 -->
           <div class="col-12 col-sm-6 col-lg-4 project-column">
             <article class="card project-card h-100" data-category="movil">
 
@@ -211,8 +206,7 @@
                 </p>
 
                 <button class="btn btn-link p-0 project-link"
-                  data-bs-toggle="modal"
-                  data-bs-target="#projectModal"
+                  data-bs-toggle="modal" data-bs-target="#projectModal"
                   data-project="Aplicación de consulta"
                   data-detail="Proyecto académico de práctica móvil. Permite trabajar con componentes, estructura de pantallas y navegación usando herramientas del ecosistema Expo.">
                   Ver detalles ↗
@@ -222,7 +216,6 @@
             </article>
           </div>
 
-          <!-- PROYECTO 3 -->
           <div class="col-12 col-sm-6 col-lg-4 project-column">
             <article class="card project-card h-100" data-category="diseno">
 
@@ -236,13 +229,12 @@
                 <h3 class="h5 fw-bold">Sitio informativo</h3>
 
                 <p class="card-text">
-                  Diseño responsive enfocado en presentar información de forma
-                  clara, ordenada y accesible desde distintos dispositivos.
+                  Diseño responsive enfocado en presentar información de forma clara,
+                  ordenada y accesible desde distintos dispositivos.
                 </p>
 
                 <button class="btn btn-link p-0 project-link"
-                  data-bs-toggle="modal"
-                  data-bs-target="#projectModal"
+                  data-bs-toggle="modal" data-bs-target="#projectModal"
                   data-project="Sitio informativo"
                   data-detail="Ejercicio de diseño frontend que utiliza estructura semántica, sistema de cuadrícula y componentes de Bootstrap para adaptarse a diferentes tamaños de pantalla.">
                   Ver detalles ↗
@@ -264,41 +256,62 @@
 
           <div class="col-12 col-lg-5">
             <p class="section-kicker">LO QUE ESTOY APRENDIENDO</p>
-            <h2 class="section-title">Herramientas para <span class="text-accent">crear.</span></h2>
+
+            <h2 class="section-title">
+              Herramientas para <span class="text-accent">crear.</span>
+            </h2>
+
             <p class="body-copy mt-3">
-              Estas son algunas herramientas con las que he tenido oportunidad
-              de practicar. Sigo aprendiendo y ganando experiencia con cada proyecto.
+              Estas son algunas herramientas con las que he tenido oportunidad de practicar.
+              Sigo aprendiendo y ganando experiencia con cada proyecto.
             </p>
           </div>
 
+          <!-- INDICADORES CIRCULARES JQUERY KNOB -->
           <div class="col-12 col-lg-7">
 
-            <div class="skill-row">
-              <div class="d-flex justify-content-between">
-                <strong>HTML5 y CSS3</strong><span>En desarrollo</span>
-              </div>
-              <div class="progress"><div class="progress-bar" style="width:75%"></div></div>
-            </div>
+            <div class="row g-4 text-center" id="skillsVisual">
 
-            <div class="skill-row">
-              <div class="d-flex justify-content-between">
-                <strong>Bootstrap 5</strong><span>En desarrollo</span>
+              <div class="col-6 col-md-3 skill-item">
+                <input type="text" class="skill-knob" value="75"
+                  data-width="110" data-height="110"
+                  data-thickness=".12" data-readonly="true"
+                  data-fgColor="#6c63ff" data-bgColor="#e9e9ef"
+                  aria-label="HTML5 y CSS3: 75 por ciento">
+                <h3 class="h6 mt-3">HTML5 y CSS3</h3>
+                <p class="small text-muted">En desarrollo</p>
               </div>
-              <div class="progress"><div class="progress-bar" style="width:70%"></div></div>
-            </div>
 
-            <div class="skill-row">
-              <div class="d-flex justify-content-between">
-                <strong>JavaScript</strong><span>En aprendizaje</span>
+              <div class="col-6 col-md-3 skill-item">
+                <input type="text" class="skill-knob" value="70"
+                  data-width="110" data-height="110"
+                  data-thickness=".12" data-readonly="true"
+                  data-fgColor="#6c63ff" data-bgColor="#e9e9ef"
+                  aria-label="Bootstrap 5: 70 por ciento">
+                <h3 class="h6 mt-3">Bootstrap 5</h3>
+                <p class="small text-muted">En desarrollo</p>
               </div>
-              <div class="progress"><div class="progress-bar" style="width:50%"></div></div>
-            </div>
 
-            <div class="skill-row">
-              <div class="d-flex justify-content-between">
-                <strong>PHP y bases de datos</strong><span>En aprendizaje</span>
+              <div class="col-6 col-md-3 skill-item">
+                <input type="text" class="skill-knob" value="50"
+                  data-width="110" data-height="110"
+                  data-thickness=".12" data-readonly="true"
+                  data-fgColor="#6c63ff" data-bgColor="#e9e9ef"
+                  aria-label="JavaScript: 50 por ciento">
+                <h3 class="h6 mt-3">JavaScript</h3>
+                <p class="small text-muted">En aprendizaje</p>
               </div>
-              <div class="progress"><div class="progress-bar" style="width:45%"></div></div>
+
+              <div class="col-6 col-md-3 skill-item">
+                <input type="text" class="skill-knob" value="45"
+                  data-width="110" data-height="110"
+                  data-thickness=".12" data-readonly="true"
+                  data-fgColor="#6c63ff" data-bgColor="#e9e9ef"
+                  aria-label="PHP y bases de datos: 45 por ciento">
+                <h3 class="h6 mt-3">PHP y bases de datos</h3>
+                <p class="small text-muted">En aprendizaje</p>
+              </div>
+
             </div>
 
             <div class="d-flex flex-wrap gap-2 mt-4">
@@ -326,9 +339,9 @@
             <div id="skillOne" class="accordion-collapse collapse show"
               data-bs-parent="#skillsAccordion">
               <div class="accordion-body">
-                Primero identifico la necesidad, después organizo el contenido
-                y la estructura, construyo una primera versión y finalmente
-                pruebo su funcionamiento en distintos tamaños de pantalla.
+                Primero identifico la necesidad, después organizo el contenido y la estructura,
+                construyo una primera versión y finalmente pruebo su funcionamiento
+                en distintos tamaños de pantalla.
               </div>
             </div>
           </div>
@@ -346,8 +359,8 @@
               data-bs-parent="#skillsAccordion">
               <div class="accordion-body">
                 Quiero profundizar en JavaScript, accesibilidad, consumo de APIs,
-                control de versiones y buenas prácticas para desarrollar
-                aplicaciones seguras y mantenibles.
+                control de versiones y buenas prácticas para desarrollar aplicaciones
+                seguras y mantenibles.
               </div>
             </div>
           </div>
@@ -359,26 +372,26 @@
     <!-- CONTACTO -->
     <section id="contacto" class="contact-section section-pad">
       <div class="container">
-
         <div class="row g-5">
 
           <div class="col-12 col-lg-5">
             <p class="section-kicker">PONTE EN CONTACTO</p>
-            <h2 class="section-title">¿Creamos algo <span class="text-accent">juntos?</span></h2>
+
+            <h2 class="section-title">
+              ¿Creamos algo <span class="text-accent">juntos?</span>
+            </h2>
 
             <p class="body-copy mt-3">
-              Si quieres platicar sobre algún proyecto, compartir una idea
-              o simplemente ponerte en contacto, puedes dejarme un mensaje aquí.
+              Si quieres platicar sobre algún proyecto, compartir una idea o simplemente
+              ponerte en contacto, puedes dejarme un mensaje aquí.
             </p>
 
             <div class="contact-note mt-4">
-              <span class="status-dot"></span>
-              Siempre dispuesto a aprender y colaborar
+              <span class="status-dot"></span> Siempre dispuesto a aprender y colaborar
             </div>
           </div>
 
           <div class="col-12 col-lg-7">
-
             <form id="contactForm" class="contact-form needs-validation" novalidate>
 
               <div class="row g-3">
@@ -387,18 +400,14 @@
                   <label for="nombre" class="form-label">Nombre</label>
                   <input type="text" class="form-control" id="nombre"
                     placeholder="Tu nombre" required minlength="2">
-                  <div class="invalid-feedback">
-                    Escribe tu nombre (mínimo 2 caracteres).
-                  </div>
+                  <div class="invalid-feedback">Escribe tu nombre (mínimo 2 caracteres).</div>
                 </div>
 
                 <div class="col-12 col-md-6">
                   <label for="correo" class="form-label">Correo electrónico</label>
                   <input type="email" class="form-control" id="correo"
                     placeholder="nombre@correo.com" required>
-                  <div class="invalid-feedback">
-                    Escribe un correo electrónico válido.
-                  </div>
+                  <div class="invalid-feedback">Escribe un correo electrónico válido.</div>
                 </div>
 
                 <div class="col-12">
@@ -417,15 +426,11 @@
                   <textarea class="form-control" id="mensaje" rows="4"
                     placeholder="Cuéntame en qué puedo ayudarte..."
                     required minlength="10"></textarea>
-                  <div class="invalid-feedback">
-                    Escribe un mensaje de al menos 10 caracteres.
-                  </div>
+                  <div class="invalid-feedback">Escribe un mensaje de al menos 10 caracteres.</div>
                 </div>
 
                 <div class="col-12 d-flex flex-wrap align-items-center gap-3">
-                  <button class="btn btn-accent btn-lg" type="submit">
-                    Enviar mensaje ↗
-                  </button>
+                  <button class="btn btn-accent btn-lg" type="submit">Enviar mensaje ↗</button>
                   <span class="form-hint">Validación HTML5 incluida.</span>
                 </div>
 
@@ -480,10 +485,16 @@
     </div>
   </div>
 
-  <!-- LIBRERÍAS: ORDEN IMPORTANTE -->
+  <!-- LIBRERÍAS: RESPETAR ESTE ORDEN -->
   <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <!-- Plugin jQuery Knob -->
   <script src="https://cdnjs.cloudflare.com/ajax/libs/jQuery-Knob/1.2.13/jquery.knob.min.js"></script>
+
+  <!-- Bootstrap -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Código propio -->
   <script src="js/main.js"></script>
 
 </body>
