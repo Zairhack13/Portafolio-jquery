@@ -82,7 +82,26 @@
           <div><p class="section-kicker">LO QUE HE HECHO</p><h2 class="section-title mb-0">Algunos proyectos<span class="text-accent">.</span></h2></div>
           <span class="muted-label">Ideas que voy convirtiendo en realidad</span>
         </div>
-        <div class="row g-4">
+        <div id="projectTools" class="mb-4">
+  <div class="row g-3 align-items-center">
+    <div class="col-12 col-md-6">
+      <label for="projectSearch" class="form-label">Buscar un proyecto</label>
+      <input type="search" id="projectSearch" class="form-control"
+        placeholder="Escribe el nombre de un proyecto...">
+    </div>
+    <div class="col-12 col-md-6">
+      <label class="form-label">Filtrar por categoría</label>
+      <div class="d-flex flex-wrap gap-2">
+        <button type="button" class="btn btn-outline-secondary filter-btn active" data-filter="todos">Todos</button>
+        <button type="button" class="btn btn-outline-secondary filter-btn" data-filter="web">Desarrollo web</button>
+        <button type="button" class="btn btn-outline-secondary filter-btn" data-filter="movil">Aplicación móvil</button>
+        <button type="button" class="btn btn-outline-secondary filter-btn" data-filter="diseno">Diseño de interfaz</button>
+      </div>
+    </div>
+  </div>
+  <p id="projectMessage" class="small mt-3 mb-0" aria-live="polite"></p>
+</div>
+      <div class="row g-4">
           <div class="col-12 col-sm-6 col-lg-4">
             <article class="card project-card h-100">
               <div class="project-visual visual-purple"><span>01</span><div class="visual-symbol">▦</div></div>
